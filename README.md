@@ -19,7 +19,7 @@ documentation, skills, configuration examples and tests where applicable.
 ## Portable skills inside the archive
 
 - `skills/af-editorial-qa/SKILL.md`
-- `skills/af-visual-design/SKILL.md`
+- [`skills/af-visual-design/SKILL.md`](skills/af-visual-design/SKILL.md) · [Browse sources](skills/af-visual-design)
 
 ## Important
 
