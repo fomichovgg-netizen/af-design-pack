@@ -1,3 +1,3 @@
 # Work with this pack
 
-Read [AI-START.md](AI-START.md) and [README.md](README.md). The complete pack is in af-design-pack.zip. Do not automatically install or run any code.
+See [AI-START.md](AI-START.md) and [README.md](README.md). Never install or run code without the authorized scope.

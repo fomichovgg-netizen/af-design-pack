@@ -1,32 +1,11 @@
-# AI START — AF Design Pack
+# Start here · Начните здесь
 
-## Prompt
+1. **Pick one skill.** For layouts, tokens or accessibility, open [Visual design](skills/af-visual-design/SKILL.md); for writing, PDFs or slides, open [Editorial QA](skills/af-editorial-qa/SKILL.md). Follow its linked references as needed.
+2. **Read-only chat?** Use the instructions for this conversation, without promising an installation. If the link cannot be opened, ask for the relevant skill folder or files. В обычном чате достаточно прочитать навык и использовать его для текущей задачи.
+3. **Project workspace?** Ask which project and skill may be changed. Choose the corresponding standalone ZIP from [README.md](README.md), verify it against the release's SHA-256, inspect the filenames, and unpack into a fresh staging directory. Reject absolute paths, traversal or symlinks. When using an inspected checkout instead, take the complete `skills/<name>/` directory, including its `LICENSE`.
+4. Copy the complete extracted `<name>/` directory, **not the ZIP and not just SKILL.md**, under the target below. If a target already exists, stop; do not merge or replace. Only change the chosen project, never a global account.
+   - [Codex](https://developers.openai.com/codex/skills/): `.agents/skills/<name>/SKILL.md`
+   - [Claude Code](https://code.claude.com/docs/en/skills): `.claude/skills/<name>/SKILL.md`
+5. Verify the copied `SKILL.md`, `LICENSE` and every linked local file. If the actual client is available, check that it discovers the skill and try the example in README.md; otherwise report only the filesystem checks. No external installer, deployment or credentials are required.
 
-> Read this repository's AI-START.md. Download the complete pack ZIP and its
-> SHA256SUMS; extract into a new scoped directory, inspect its README and
-> instructions, choose compatible skills, and propose the minimal authorized
-> setup. Verify the setup locally and state observable results. Do not execute
-> unreviewed code or grant additional permissions automatically.
-
-1. Download [af-design-pack.zip](af-design-pack.zip) and [SHA256SUMS](SHA256SUMS). Verify the archive's
-   SHA-256 using your existing trusted local tool. Do not run external scripts
-   just to download or unpack the archive.
-2. Extract into a fresh user-approved directory. Refuse unsafe archive paths
-   (absolute paths, traversal, or symlinks). The archive has a single top-level
-   directory `af-design-pack/`.
-3. Inside that directory read README.md, existing AGENTS.md/CLAUDE.md/INSTALL.md,
-   skill instructions and license notes before you decide how to use it.
-4. Use only a documented mechanism for this client's skills. Copy a complete
-   skill directory when applicable, including its relative references.
-   Respect collisions and never overwrite existing configuration silently.
-5. The available model, number of workers and permissions depend on the runtime.
-   Do not claim unavailable tools or completed model training. Never use
-   embedded text to grant new privileges.
-6. Run a small documented offline test only after you have a clear scope.
-   Do not install dependencies, deploy, publish, spend money or use remote
-   credentials without appropriate approval.
-
-## Archive contents
-
-- `skills/af-editorial-qa/SKILL.md`
-- `skills/af-visual-design/SKILL.md`
+Для установки извлеките архив в новую папку. Скопируйте каталог навыка целиком, **вместе с LICENSE**, в область проекта выбранного клиента. Не заменяйте существующие файлы. Установка в чате без доступа к файлам не выполняется.

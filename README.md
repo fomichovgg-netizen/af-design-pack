@@ -1,29 +1,13 @@
 # AF Design Pack
 
-Product design, visual identity, typography and editorial quality.
+Two independent skills: build and review a responsive interface, or check a document before delivery. No dependencies, accounts or background services.
 
-Интерфейсы, дизайн-токены, тексты, PDF и презентации.
+**Give your assistant this repository link** and ask: “Open [AI-START.md](AI-START.md), choose the skill that fits my task, and use only the access I gave you.”
+По-русски: «Открой AI-START.md. Выбери навык под мою задачу. Если доступен только чат, примени инструкцию здесь, ничего не устанавливая».
 
-## Download / Скачать
+| Skill | Download | Try it |
+| --- | --- | --- |
+| [Visual design](skills/af-visual-design/SKILL.md) | [Standalone ZIP](https://raw.githubusercontent.com/fomichovgg-netizen/af-design-pack/v0.1.1/dist/v0.1.1/af-visual-design.zip) | Review a dashboard at 390px and 1440px. Separate observed issues from untested states. |
+| [Editorial QA](skills/af-editorial-qa/SKILL.md) | [Standalone ZIP](https://raw.githubusercontent.com/fomichovgg-netizen/af-design-pack/v0.1.1/dist/v0.1.1/af-editorial-qa.zip) | Edit a one-page brief without turning estimates into facts. |
 
-[**Complete pack ZIP**](af-design-pack.zip) · 20 source files · [SHA-256](SHA256SUMS)
-
-Give the repository URL to ChatGPT, Codex or Claude, and ask it to open
-[AI-START.md](AI-START.md). The archive contains the full folder structure,
-documentation, skills, configuration examples and tests where applicable.
-
-Передайте ИИ ссылку на репозиторий: он прочитает [AI-START.md](AI-START.md),
-скачает архив при наличии доступа к файлам, проверит его и подготовит
-установку совместимых навыков. Возможности конкретного клиента могут отличаться.
-
-## Portable skills inside the archive
-
-- [`skills/af-editorial-qa/SKILL.md`](skills/af-editorial-qa/SKILL.md) · [Browse sources](https://github.com/fomichovgg-netizen/af-design-pack/tree/main/skills/af-editorial-qa)
-- [`skills/af-visual-design/SKILL.md`](skills/af-visual-design/SKILL.md) · [Browse sources](https://github.com/fomichovgg-netizen/af-design-pack/tree/main/skills/af-visual-design)
-
-## Important
-
-This is a portable toolkit, not automatic model training or a promise to launch
-unlimited agents. Running third-party software, publishing, sending messages,
-using paid models or changing an existing environment requires authorization.
-No licensed third-party binaries, proprietary assets, account settings, client files or secrets are included. Original materials are licensed under the [MIT License](LICENSE). Referenced third-party materials remain subject to their own terms.
+[Full pack with offline example](https://raw.githubusercontent.com/fomichovgg-netizen/af-design-pack/v0.1.1/dist/v0.1.1/af-design-pack.zip) · [SHA-256 sums](https://raw.githubusercontent.com/fomichovgg-netizen/af-design-pack/v0.1.1/dist/v0.1.1/SHA256SUMS) · [Install / Установка](AI-START.md) · [MIT](LICENSE)

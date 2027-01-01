@@ -1,3 +1,3 @@
-# Installation
+# Installation · Установка
 
-Follow [AI-START.md](AI-START.md). Download and verify the full ZIP; use the installation guide inside the extracted pack.
+See [AI-START.md](AI-START.md) for a chat-only path and project-local Codex or Claude Code installation. An individual skill includes the full license notice.

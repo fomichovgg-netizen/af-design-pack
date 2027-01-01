@@ -1,3 +1,3 @@
-# Claude Code entry point
+# Claude Code
 
-Read [AI-START.md](AI-START.md); follow supported skill mechanisms in the active environment. The full pack is in af-design-pack.zip.
+See [AI-START.md](AI-START.md) for project-local installation, or read the relevant skill in place. Do not copy global settings or run external installers.
